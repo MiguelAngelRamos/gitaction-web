@@ -1,0 +1,22 @@
+{
+  "name": "web-documentacion",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sitio web pedagógico del pipeline CI/CD DevSecOps Angular 21 · Tokyo Night",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "@braintree/sanitize-url": "^7.1.1",
+    "cytoscape": "^3.30.4",
+    "cytoscape-cose-bilkent": "^4.1.0",
+    "dayjs": "^1.11.13",
+    "debug": "^4.4.0",
+    "mermaid": "^11.4.1",
+    "vitepress": "^1.5.0",
+    "vitepress-plugin-mermaid": "^2.0.17"
+  }
+}

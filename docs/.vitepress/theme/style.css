@@ -1,0 +1,301 @@
+/* ════════════════════════════════════════════════════════════════
+   Tokyo Night · paleta para VitePress
+   Inspirado en https://github.com/folke/tokyonight.nvim
+   ════════════════════════════════════════════════════════════════ */
+
+:root {
+  /* Paleta base */
+  --tn-bg: #1a1b26;
+  --tn-bg-dark: #16161e;
+  --tn-bg-highlight: #292e42;
+  --tn-bg-elv: #1f2335;
+  --tn-terminal-black: #414868;
+  --tn-fg: #c0caf5;
+  --tn-fg-dark: #a9b1d6;
+  --tn-fg-gutter: #3b4261;
+  --tn-comment: #565f89;
+  --tn-dark3: #545c7e;
+  --tn-dark5: #737aa2;
+
+  /* Colores de acento */
+  --tn-blue: #7aa2f7;
+  --tn-cyan: #7dcfff;
+  --tn-magenta: #bb9af7;
+  --tn-magenta2: #ff007c;
+  --tn-purple: #9d7cd8;
+  --tn-orange: #ff9e64;
+  --tn-yellow: #e0af68;
+  --tn-green: #9ece6a;
+  --tn-green1: #73daca;
+  --tn-teal: #1abc9c;
+  --tn-red: #f7768e;
+  --tn-red1: #db4b4b;
+
+  /* Tipografía */
+  --vp-font-family-base: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif;
+  --vp-font-family-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+/* ────────────────────────────────────────────────────────────────
+   DARK MODE · Tokyo Night Night
+   ──────────────────────────────────────────────────────────────── */
+.dark {
+  /* Backgrounds */
+  --vp-c-bg: var(--tn-bg);
+  --vp-c-bg-alt: var(--tn-bg-dark);
+  --vp-c-bg-elv: var(--tn-bg-elv);
+  --vp-c-bg-soft: var(--tn-bg-highlight);
+
+  /* Text */
+  --vp-c-text-1: var(--tn-fg);
+  --vp-c-text-2: var(--tn-fg-dark);
+  --vp-c-text-3: var(--tn-comment);
+
+  /* Dividers / borders */
+  --vp-c-divider: var(--tn-fg-gutter);
+  --vp-c-gutter: var(--tn-fg-gutter);
+  --vp-c-border: var(--tn-fg-gutter);
+
+  /* Brand · acento principal */
+  --vp-c-brand-1: var(--tn-cyan);
+  --vp-c-brand-2: var(--tn-blue);
+  --vp-c-brand-3: var(--tn-magenta);
+  --vp-c-brand-soft: rgba(122, 162, 247, 0.16);
+
+  /* Botones */
+  --vp-button-brand-bg: var(--tn-blue);
+  --vp-button-brand-hover-bg: var(--tn-cyan);
+  --vp-button-brand-active-bg: var(--tn-magenta);
+  --vp-button-brand-text: var(--tn-bg);
+  --vp-button-brand-border: transparent;
+
+  --vp-button-alt-bg: var(--tn-bg-highlight);
+  --vp-button-alt-hover-bg: var(--tn-fg-gutter);
+  --vp-button-alt-text: var(--tn-fg);
+  --vp-button-alt-border: var(--tn-fg-gutter);
+
+  /* Code · inline y bloques */
+  --vp-c-bg-code: var(--tn-bg-highlight);
+  --vp-code-bg: rgba(125, 207, 255, 0.10);
+  --vp-code-color: var(--tn-cyan);
+  --vp-code-block-bg: var(--tn-bg-dark);
+  --vp-code-block-divider-color: var(--tn-fg-gutter);
+  --vp-code-line-highlight-color: rgba(122, 162, 247, 0.08);
+  --vp-code-line-number-color: var(--tn-comment);
+  --vp-code-tab-active-bar-color: var(--tn-magenta);
+
+  /* Custom blocks · tips / warnings / danger */
+  --vp-custom-block-tip-border: var(--tn-cyan);
+  --vp-custom-block-tip-text: var(--tn-cyan);
+  --vp-custom-block-tip-bg: rgba(125, 207, 255, 0.08);
+  --vp-custom-block-tip-code-bg: rgba(125, 207, 255, 0.16);
+
+  --vp-custom-block-info-border: var(--tn-blue);
+  --vp-custom-block-info-text: var(--tn-blue);
+  --vp-custom-block-info-bg: rgba(122, 162, 247, 0.08);
+  --vp-custom-block-info-code-bg: rgba(122, 162, 247, 0.16);
+
+  --vp-custom-block-warning-border: var(--tn-yellow);
+  --vp-custom-block-warning-text: var(--tn-yellow);
+  --vp-custom-block-warning-bg: rgba(224, 175, 104, 0.08);
+  --vp-custom-block-warning-code-bg: rgba(224, 175, 104, 0.16);
+
+  --vp-custom-block-danger-border: var(--tn-red);
+  --vp-custom-block-danger-text: var(--tn-red);
+  --vp-custom-block-danger-bg: rgba(247, 118, 142, 0.08);
+  --vp-custom-block-danger-code-bg: rgba(247, 118, 142, 0.16);
+
+  --vp-custom-block-important-border: var(--tn-magenta);
+  --vp-custom-block-important-text: var(--tn-magenta);
+  --vp-custom-block-important-bg: rgba(187, 154, 247, 0.08);
+
+  /* Tables */
+  --vp-table-row-bg: var(--tn-bg);
+  --vp-table-alt-row-bg: var(--tn-bg-elv);
+  --vp-table-border: var(--tn-fg-gutter);
+}
+
+/* ────────────────────────────────────────────────────────────────
+   HERO · landing
+   ──────────────────────────────────────────────────────────────── */
+:root {
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #7aa2f7 0%, #bb9af7 50%, #ff9e64 100%);
+
+  --vp-home-hero-image-background-image: linear-gradient(-45deg, #7aa2f7 50%, #bb9af7 50%);
+  --vp-home-hero-image-filter: blur(56px);
+}
+
+.dark {
+  --vp-home-hero-image-filter: blur(72px);
+}
+
+/* ────────────────────────────────────────────────────────────────
+   FEATURES · home cards
+   ──────────────────────────────────────────────────────────────── */
+.dark .VPFeature {
+  background-color: var(--tn-bg-elv) !important;
+  border-color: var(--tn-fg-gutter) !important;
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.dark .VPFeature:hover {
+  border-color: var(--tn-cyan) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(125, 207, 255, 0.12);
+}
+
+.VPFeature .icon {
+  font-size: 32px !important;
+  background: linear-gradient(135deg, #7aa2f7, #bb9af7) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+/* ────────────────────────────────────────────────────────────────
+   LINKS · acento Tokyo Night
+   ──────────────────────────────────────────────────────────────── */
+.dark .vp-doc a {
+  color: var(--tn-cyan);
+  text-decoration-color: rgba(125, 207, 255, 0.4);
+  transition: color 0.15s, text-decoration-color 0.15s;
+}
+
+.dark .vp-doc a:hover {
+  color: var(--tn-magenta);
+  text-decoration-color: var(--tn-magenta);
+}
+
+/* ────────────────────────────────────────────────────────────────
+   CODE · números de línea y resaltado
+   ──────────────────────────────────────────────────────────────── */
+.dark .vp-doc div[class*='language-'] pre {
+  background-color: var(--tn-bg-dark) !important;
+}
+
+.dark .vp-doc code {
+  color: var(--tn-cyan);
+  background-color: rgba(125, 207, 255, 0.10);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.875em;
+}
+
+.dark .vp-doc pre code {
+  background-color: transparent !important;
+  padding: 0;
+}
+
+/* ────────────────────────────────────────────────────────────────
+   TABLES
+   ──────────────────────────────────────────────────────────────── */
+.dark .vp-doc table {
+  border-color: var(--tn-fg-gutter);
+}
+
+.dark .vp-doc th {
+  background-color: var(--tn-bg-highlight);
+  color: var(--tn-cyan);
+  border-color: var(--tn-fg-gutter);
+}
+
+.dark .vp-doc td {
+  border-color: var(--tn-fg-gutter);
+}
+
+/* ────────────────────────────────────────────────────────────────
+   BLOCKQUOTES
+   ──────────────────────────────────────────────────────────────── */
+.dark .vp-doc blockquote {
+  border-left: 3px solid var(--tn-magenta);
+  background-color: rgba(187, 154, 247, 0.06);
+  color: var(--tn-fg-dark);
+  padding: 12px 16px;
+  border-radius: 0 6px 6px 0;
+}
+
+/* ────────────────────────────────────────────────────────────────
+   SIDEBAR · activa indicador con acento
+   ──────────────────────────────────────────────────────────────── */
+.dark .VPSidebarItem.is-active > .item .link .text,
+.dark .VPSidebarItem.is-active > .item .link:hover .text {
+  color: var(--tn-cyan) !important;
+}
+
+.dark .VPSidebarItem.is-active > .item .indicator {
+  background-color: var(--tn-cyan) !important;
+}
+
+/* ────────────────────────────────────────────────────────────────
+   MERMAID · contenedor centrado y con fondo elevado
+   ──────────────────────────────────────────────────────────────── */
+.mermaid.tokyo-night-diagram {
+  background-color: var(--tn-bg-dark);
+  border: 1px solid var(--tn-fg-gutter);
+  border-radius: 8px;
+  padding: 24px;
+  margin: 24px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.mermaid svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ────────────────────────────────────────────────────────────────
+   SCROLLBAR · sutil en Tokyo Night
+   ──────────────────────────────────────────────────────────────── */
+.dark ::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: var(--tn-bg-dark);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: var(--tn-fg-gutter);
+  border-radius: 6px;
+  border: 2px solid var(--tn-bg-dark);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: var(--tn-dark3);
+}
+
+/* ────────────────────────────────────────────────────────────────
+   BADGES personalizados
+   ──────────────────────────────────────────────────────────────── */
+.tn-badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.78em;
+  font-weight: 600;
+  background: rgba(125, 207, 255, 0.12);
+  color: var(--tn-cyan);
+  border: 1px solid rgba(125, 207, 255, 0.3);
+  font-family: var(--vp-font-family-mono);
+}
+
+.tn-badge.warn {
+  background: rgba(224, 175, 104, 0.12);
+  color: var(--tn-yellow);
+  border-color: rgba(224, 175, 104, 0.3);
+}
+
+.tn-badge.danger {
+  background: rgba(247, 118, 142, 0.12);
+  color: var(--tn-red);
+  border-color: rgba(247, 118, 142, 0.3);
+}
+
+.tn-badge.purple {
+  background: rgba(187, 154, 247, 0.12);
+  color: var(--tn-magenta);
+  border-color: rgba(187, 154, 247, 0.3);
+}
